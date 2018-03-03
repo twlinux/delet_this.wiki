@@ -1,6 +1,6 @@
 Observe the script [note.js](https://github.com/twlinux/delet_this/blob/master/note.js). DOM is being changed using the jQuery method `html()`, which introduces an injection vulnerability. We need to pass malicious code into the variable `note`. After a bit of Googling, you would have found out that `document.location.search` refers to the URL parameter queries. This is apparent if you've noticed the unusually long link that was originally provided on the post...
 
-![screenshot](/img/delet-this-sc.png)
+![screenshot](https://github.com/twlinux/delet_this/blob/master/screenshot.png?raw=true)
 
 We can inject code by modifying what comes after `?note=` in the URL. But what we send must be [encoded](https://meyerweb.com/eric/tools/dencoder/) first...
 
