@@ -2,7 +2,7 @@ Observe the script [note.js](https://github.com/twlinux/delet_this/blob/master/n
 
 ![screenshot](/img/delet-this-sc.png)
 
-We can inject code by modifying what comes after `?note=` in the URL. But what we send must be encoded first... <https://meyerweb.com/eric/tools/dencoder/>
+We can inject code by modifying what comes after `?note=` in the URL. But what we send must be [encoded](https://meyerweb.com/eric/tools/dencoder/) first...
 
 ```javascript
 document.getElementById('page-title').innerText = 'you are a beautiful person';
